@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://c6rsdqytr7f4q"]
+
+[ext_resource type="Script" uid="uid://b3r5013s410v5" path="res://scripts/heart.gd" id="1_6xiko"]
+[ext_resource type="Texture2D" uid="uid://23ugscppfwv7" path="res://romario-tileMap/flowerIcon3.tres" id="2_6xiko"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_draog"]
+radius = 3.1622777
+
+[node name="heart" type="Area2D"]
+script = ExtResource("1_6xiko")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1)
+shape = SubResource("CircleShape2D_draog")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_6xiko")

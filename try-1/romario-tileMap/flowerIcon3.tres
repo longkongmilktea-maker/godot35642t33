@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://23ugscppfwv7"]
+
+[ext_resource type="Texture2D" uid="uid://dm1g77i72v7ax" path="res://romario-tileMap/Outdoor_Decor_Free2.png" id="1_44cmv"]
+
+[resource]
+atlas = ExtResource("1_44cmv")
+region = Rect2(20, 148, 12, 16)

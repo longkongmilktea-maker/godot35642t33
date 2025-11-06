@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://6ivrvennf23f"]
+
+[ext_resource type="Script" uid="uid://bmm51g0tw30rg" path="res://scripts/bell.gd" id="1_f62kl"]
+[ext_resource type="Texture2D" uid="uid://du3s2ditxo5tc" path="res://romario-tileMap/flowerIcon2.tres" id="2_f62kl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_draog"]
+radius = 3.1622777
+
+[node name="tulip" type="Area2D"]
+script = ExtResource("1_f62kl")
+item_name = "tulip"
+icon = ExtResource("2_f62kl")
+amount = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1)
+shape = SubResource("CircleShape2D_draog")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_f62kl")

@@ -1,0 +1,57 @@
+[gd_scene load_steps=8 format=3 uid="uid://6jvt6rib4txn"]
+
+[ext_resource type="Texture2D" uid="uid://b4dbr16iwhxs6" path="res://purin.png" id="1_7ofgl"]
+[ext_resource type="Script" uid="uid://bxa07i2owlbe5" path="res://scripts/purin.gd" id="1_dl2eq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ofgl"]
+atlas = ExtResource("1_7ofgl")
+region = Rect2(0, 0, 42, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dl2eq"]
+atlas = ExtResource("1_7ofgl")
+region = Rect2(42, 0, 42, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y50wp"]
+atlas = ExtResource("1_7ofgl")
+region = Rect2(84, 0, 42, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3iooa"]
+atlas = ExtResource("1_7ofgl")
+region = Rect2(126, 0, 42, 50)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_outb7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ofgl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dl2eq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y50wp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3iooa")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="purin" type="CharacterBody2D"]
+z_as_relative = false
+y_sort_enabled = true
+collision_layer = 3
+collision_mask = 3
+collision_priority = 2.0
+script = ExtResource("1_dl2eq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 7)
+sprite_frames = SubResource("SpriteFrames_outb7")
+frame_progress = 0.051237542
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(1, 0)
+polygon = PackedVector2Array(-16, -3, -19, 0, -18, 4, -14, 7, -9, 2, -14, 10, -15, 12, -14, 15, -13, 18, -1, 17, 9, 17, 12, 15, 12, 11, 12, 8, 10, 5, 13, 7, 15, 6, 17, 0, 9, -8, 3, -13, -5, -13, -14, -5)
